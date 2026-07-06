@@ -1,0 +1,30 @@
+$ python login_scraper_demo.py once
+
+[13:01:59] navigating to login: https://quotes.toscrape.com/login
+[13:02:01] login confirmed
+[13:02:01] loading data page: https://quotes.toscrape.com/js/
+[13:02:02] extracted 10 rows
+[
+  {
+    "text": "\u201cThe world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.\u201d",
+    "author": "Albert Einstein",
+    "tags": ["change", "deep-thoughts", "thinking", "world"],
+    "scraped_at": "2026-07-05T13:02:02.292601+00:00"
+  },
+  {
+    "text": "\u201cIt is our choices, Harry, that show what we truly are, far more than our abilities.\u201d",
+    "author": "J.K. Rowling",
+    "tags": ["abilities", "choices"],
+    "scraped_at": "2026-07-05T13:02:02.324333+00:00"
+  },
+  {
+    "text": "\u201cThere are only two ways to live your life...\u201d",
+    "author": "Albert Einstein",
+    "tags": ["inspirational", "life", "live", "miracle", "miracles"],
+    "scraped_at": "2026-07-05T13:02:02.377840+00:00"
+  }
+]
+... total 10 rows
+
+# Real run on a Linux VPS (Ubuntu, Python 3.10, Playwright + Chromium headless).
+# Login succeeded, JS-rendered rows extracted. Output shape feeds signal_filter.py directly.
